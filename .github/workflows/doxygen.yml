@@ -30,6 +30,7 @@ jobs:
         run: |
           mkdir -p ./structure/shared/gfx/
           cp ./elements.h ./structure/shared/gfx/
+          cp ./color.h ./structure/shared/gfx/
 
       - name: Setup Pages
         id: pages
