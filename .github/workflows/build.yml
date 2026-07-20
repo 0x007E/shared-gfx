@@ -23,7 +23,6 @@ jobs:
           mkdir -p ./${{ env.OUTPUT_FOLDER }}/core_types/gfx
           cp -r ./color.h ./${{ env.OUTPUT_FOLDER }}/core_types/gfx/
           cp -r ./elements.h ./${{ env.OUTPUT_FOLDER }}/core_types/gfx/
-          cp -r ./LICENSE  ./${{ env.OUTPUT_FOLDER }}/LICENSE
           
       - name: Pack files for upload
         run: |

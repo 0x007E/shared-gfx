@@ -21,7 +21,8 @@ jobs:
           mkdir -p ./${{ env.OUTPUT_FOLDER }}/core_types/gfx
           cp -r ./color.h ./${{ env.OUTPUT_FOLDER }}/core_types/gfx/
           cp -r ./elements.h ./${{ env.OUTPUT_FOLDER }}/core_types/gfx/
-          cp -r ./LICENSE  ./${{ env.OUTPUT_FOLDER }}/LICENSE
+          
+          cp -r ./LICENSE  ./${{ env.OUTPUT_FOLDER }}/
 
       - name: Upload library package
         uses: actions/upload-artifact@v7
@@ -62,7 +63,7 @@ jobs:
             zip -r ./${{ env.FILENAME }}.zip ./${{ env.FILENAME }}
             cd ..
 
-      - name: Upload KiCAD Files
+      - name: Upload files
         run: |
           gh release upload ${{ github.ref_name }} \
             ./artifact/${{ env.FILENAME }}.tar.gz \

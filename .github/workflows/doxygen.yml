@@ -29,8 +29,8 @@ jobs:
       - name: Prepare files for Doxygen
         run: |
           mkdir -p ./structure/core_types/gfx/
-          cp ./color.h ./structure/core_types/gfx/
-          cp ./elements.h ./structure/core_types/gfx/
+          cp -r ./color.h ./structure/core_types/gfx/
+          cp -r ./elements.h ./structure/core_types/gfx/
 
       - name: Setup Pages
         id: pages
